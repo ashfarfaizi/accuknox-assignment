@@ -1,6 +1,6 @@
 # AccuKnox assignment: Problem Statement 1
 
-Python 3.9+.
+Python 3.7+.
 
     pip install -r requirements.txt
     python mock_api.py                                         # terminal 1
