@@ -1,0 +1,27 @@
+[
+  {
+    "title": "The Cuckoo's Egg",
+    "author": "Clifford Stoll",
+    "publication_year": 1989
+  },
+  {
+    "title": "Applied Cryptography",
+    "author": "Bruce Schneier",
+    "publication_year": 1994
+  },
+  {
+    "title": "Hacking: The Art of Exploitation",
+    "author": "Jon Erickson",
+    "publication_year": 2003
+  },
+  {
+    "title": "The Web Application Hacker's Handbook",
+    "author": "Dafydd Stuttard, Marcus Pinto",
+    "publication_year": 2007
+  },
+  {
+    "title": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "publication_year": 2017
+  }
+]

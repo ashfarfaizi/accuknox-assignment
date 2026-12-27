@@ -1,0 +1,82 @@
+[
+  {
+    "student": "Asha",
+    "subject": "Math",
+    "score": 91
+  },
+  {
+    "student": "Asha",
+    "subject": "Science",
+    "score": 88
+  },
+  {
+    "student": "Asha",
+    "subject": "English",
+    "score": 94
+  },
+  {
+    "student": "Rohan",
+    "subject": "Math",
+    "score": 72
+  },
+  {
+    "student": "Rohan",
+    "subject": "Science",
+    "score": 65
+  },
+  {
+    "student": "Rohan",
+    "subject": "English",
+    "score": 79
+  },
+  {
+    "student": "Meera",
+    "subject": "Math",
+    "score": 85
+  },
+  {
+    "student": "Meera",
+    "subject": "Science",
+    "score": 90
+  },
+  {
+    "student": "Meera",
+    "subject": "English",
+    "score": 81
+  },
+  {
+    "student": "Kabir",
+    "subject": "Math",
+    "score": 58
+  },
+  {
+    "student": "Kabir",
+    "subject": "Science",
+    "score": 70
+  },
+  {
+    "student": "Kabir",
+    "subject": "English",
+    "score": 64
+  },
+  {
+    "student": "Divya",
+    "subject": "Math",
+    "score": 77
+  },
+  {
+    "student": "Divya",
+    "subject": "Science",
+    "score": 83
+  },
+  {
+    "student": "Divya",
+    "subject": "English",
+    "score": 80
+  },
+  {
+    "student": "Kabir",
+    "subject": "History",
+    "score": null
+  }
+]
